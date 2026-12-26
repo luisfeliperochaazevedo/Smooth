@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Smooth: grave a tela e deixe o vídeo mais fluido</title>
+<meta name="description" content="App Android gratuito para gravar a tela, interpolar quadros, assistir e editar vídeos no próprio celular.">
+<link rel="icon" href="assets/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0f1a;--card:#151b2b;--chip:#232c42;--blue:#0050ff;--muted:#a7b1c9}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:#fff;font:17px/1.55 Outfit,system-ui,sans-serif}
+.wrap{max-width:1080px;margin:auto;padding:0 20px}
+nav{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:14px 0}
+.brand{display:flex;gap:10px;align-items:center;font-weight:800;font-size:22px}.brand img{width:40px;border-radius:50%}
+a{color:inherit}a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.btn{display:inline-block;background:var(--blue);padding:13px 26px;border-radius:99px;text-decoration:none;font-weight:600;text-align:center}
+.btn.alt{background:var(--chip)}
+header{padding:48px 0 24px}h1{font-size:clamp(38px,7vw,72px);line-height:1.04;letter-spacing:-.02em;max-width:14ch}
+h2{font-size:clamp(27px,4vw,40px);line-height:1.15;margin-bottom:10px}
+.lead{color:var(--muted);max-width:62ch}.actions{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 8px}
+.demo{background:var(--card);border-radius:32px;padding:22px;margin-top:32px}
+.track{position:relative;height:42px;margin:6px 0 16px;background:var(--chip);border-radius:99px;container-type:inline-size}
+.ball{position:absolute;top:5px;left:5px;width:32px;height:32px;border-radius:50%;background:var(--muted);animation:go 2s steps(12) infinite alternate}
+.smooth .ball{background:var(--blue);animation-timing-function:linear}
+@keyframes go{to{transform:translateX(calc(100cqw - 42px))}}
+@media(prefers-reduced-motion:reduce){.ball{animation:none}html{scroll-behavior:auto}}
+section{padding:56px 0 0}
+.row{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:26px 0 10px}
+figure{flex:0 0 min(270px,72vw);scroll-snap-align:start}
+figure img{display:block;width:100%;height:auto;border-radius:28px;border:6px solid var(--chip)}
+figcaption{color:var(--muted);text-align:center;padding-top:10px}
+.wide{margin-top:20px}
+.times{margin-top:24px;display:grid;gap:12px}
+.times div{display:flex;justify-content:space-between;gap:12px;padding:13px 22px;border-radius:99px;background:linear-gradient(var(--blue),var(--blue)) 0/var(--w) 100% no-repeat var(--chip)}
+.times dd{font-weight:800}
+#baixar{margin-top:64px;background:var(--card);border-radius:32px;padding:32px}
+ol,ul{padding-left:22px;color:var(--muted);margin:14px 0}
+footer{padding:40px 0;color:var(--muted);font-size:15px}
+</style></head><body><div class="wrap">
+<nav><span class="brand"><img src="assets/img/logo.png" alt="">Smooth</span><a class="btn" href="#baixar">Baixar o app</a></nav>
+<main><header><h1>Grave a tela. Deixe o movimento liso.</h1>
+<p class="lead">Um app Android que grava, cria quadros intermediários e edita seus vídeos no próprio celular. Ele não pede acesso à internet.</p>
+<div class="actions"><a class="btn" href="downloads/Smooth-8.5.apk" download>Baixar APK 8.5</a><a class="btn alt" href="#gravar">Ver as telas</a></div>
+<div class="demo" aria-label="Ilustração: movimento com poucos quadros e com mais quadros"><p>Poucos quadros</p><div class="track"><div class="ball"></div></div><p>Mais quadros</p><div class="track smooth"><div class="ball"></div></div><p class="lead">Ilustração do efeito, não é uma gravação do app.</p></div></header>
+<section id="gravar"><h2>Grave a tela e controle por cima de qualquer app</h2><p class="lead">Grave em 30 ou 60 FPS, com microfone e áudio interno. O botão flutuante grava, pausa e para sem você voltar ao Smooth.</p><div class="row"><figure><a href="assets/img/gravar.jpg"><img src="assets/img/gravar.jpg" alt="Aba Gravar" loading="lazy"></a><figcaption>Começar a gravar</figcaption></figure><figure><a href="assets/img/botao-aberto.jpg"><img src="assets/img/botao-aberto.jpg" alt="Botão flutuante aberto sobre a tela inicial" loading="lazy"></a><figcaption>Botão flutuante</figcaption></figure><figure><a href="assets/img/captura.jpg"><img src="assets/img/captura.jpg" alt="Ajustes de captura" loading="lazy"></a><figcaption>Resolução e áudio</figcaption></figure></div></section><section id="fluidez"><h2>Deixe o vídeo mais fluido</h2><p class="lead">A interpolação cria quadros intermediários depois da gravação, até 144 FPS. Escolha Normal para mais qualidade ou Super Fast para mais velocidade.</p><div class="row"><figure><a href="assets/img/interpolar.jpg"><img src="assets/img/interpolar.jpg" alt="Aba Interpolação com Super Fast" loading="lazy"></a><figcaption>Normal ou Super Fast</figcaption></figure><figure><a href="assets/img/exportacao.jpg"><img src="assets/img/exportacao.jpg" alt="Ajustes de exportação" loading="lazy"></a><figcaption>Resolução, FPS e formato</figcaption></figure></div></section><section id="tempos"><h2>Quanto tempo leva</h2><p class="lead">Medido pelo autor na versão 7.0, com um vídeo de 57 segundos em um celular com Helio G99. No seu aparelho pode ser diferente.</p>
+<dl class="times"><div style="--w:100%"><dt>Normal</dt><dd>42 s</dd></div><div style="--w:33%"><dt>Super Fast</dt><dd>14 s</dd></div><div style="--w:26%"><dt>Super Fast Rápido</dt><dd>11 s</dd></div></dl></section><section id="editar"><h2>Assista e edite sem sair do app</h2><p class="lead">Galeria própria, player com controle de velocidade e um editor para cortar, trocar o som, girar e redimensionar.</p><div class="row"><figure><a href="assets/img/galeria.jpg"><img src="assets/img/galeria.jpg" alt="Galeria de vídeos" loading="lazy"></a><figcaption>Galeria</figcaption></figure><figure><a href="assets/img/player.jpg"><img src="assets/img/player.jpg" alt="Player de vídeo" loading="lazy"></a><figcaption>Player</figcaption></figure><figure><a href="assets/img/editor.jpg"><img src="assets/img/editor.jpg" alt="Editor com linha do tempo" loading="lazy"></a><figcaption>Editor</figcaption></figure></div></section><figure class="wide"><img src="assets/img/player-deitado.jpg" alt="Player em tela cheia na horizontal" loading="lazy"><figcaption>Player com a tela deitada</figcaption></figure><section id="ajustar"><h2>Ajuste do seu jeito</h2><p class="lead">Cores, cantos, tamanho do texto, temas e todos os detalhes do botão flutuante.</p><div class="row"><figure><a href="assets/img/ajustes.jpg"><img src="assets/img/ajustes.jpg" alt="Menus de ajustes" loading="lazy"></a><figcaption>Ajustes</figcaption></figure><figure><a href="assets/img/aparencia.jpg"><img src="assets/img/aparencia.jpg" alt="Cores e aparência" loading="lazy"></a><figcaption>Aparência</figcaption></figure><figure><a href="assets/img/botao-ajustes.jpg"><img src="assets/img/botao-ajustes.jpg" alt="Ajustes do botão flutuante" loading="lazy"></a><figcaption>Botão flutuante</figcaption></figure><figure><a href="assets/img/natal.jpg"><img src="assets/img/natal.jpg" alt="Tema de Natal com neve" loading="lazy"></a><figcaption>Tema de Natal</figcaption></figure><figure><a href="assets/img/tutorial.jpg"><img src="assets/img/tutorial.jpg" alt="Tutorial inicial" loading="lazy"></a><figcaption>Tutorial no primeiro uso</figcaption></figure></div></section>
+<section id="baixar"><h2>Baixar o Smooth 8.5</h2><p class="lead">Para Android 10 ou mais novo. O arquivo tem cerca de 130 KB.</p>
+<div class="actions"><a class="btn" href="downloads/Smooth-8.5.apk" download>Baixar APK 8.5</a></div>
+<ol><li>Baixe o arquivo no celular e toque nele.</li><li>Se o Android pedir, permita instalar apps desta fonte.</li><li>Ao gravar, aceite a captura de tela. O microfone e o botão flutuante pedem permissões próprias.</li></ol>
+<p class="lead">O Smooth não está na Play Store, por isso o Android pode mostrar um aviso. Quem já tem uma versão com outra assinatura precisa desinstalar antes, e os vídeos em Filmes/Smooth continuam no celular.</p>
+<p class="lead">No computador, baixe o APK e transfira para o celular por cabo ou nuvem.</p></section></main>
+<footer>A interpolação pode gerar pequenas distorções em alguns vídeos.</footer></div></body></html>
